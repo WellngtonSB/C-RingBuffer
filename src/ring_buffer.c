@@ -37,7 +37,7 @@ rb->head = (rb->head + 1) % rb->size; // ciclo
         return true;
 }
 bool rb_pop(ring_buffer_t *rb, int *data){
-    if(rb == NULL || rb->head == rb->tail && rb->full == false){
+    if(rb == NULL || (rb->head == rb->tail && rb->full == false)){
         return false;
     }
 

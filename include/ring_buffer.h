@@ -14,7 +14,9 @@ typedef struct {
 
 } ring_buffer_t;
 
-rinf_buffer_t* rb_init(int size);
+ring_buffer_t* rb_init(int size);
 void rb_free(ring_buffer_t *rb);
-bool rb_punsh(ring_buffer_t *rb, int data);
-bool rb_pop(ring_buffer_t *rb, *data);
+bool rb_push(ring_buffer_t *rb, int data);
+bool rb_pop(ring_buffer_t *rb, int *data);
+
+#endif
