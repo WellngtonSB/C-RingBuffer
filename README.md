@@ -14,7 +14,7 @@ Lógica de Sistemas: Implementação de controle de estado (cheio/vazio) e trata
 
 Estrutura de Projetos em C: Organização modular com separação de headers (include/) e código-fonte (src/).
 
-🛠️ Como Funciona
+🛠️ Como Funciona:
 O sistema simula uma esteira industrial de sensores:
 
 Entrada: Dados (temperaturas) são enviados para o buffer.
